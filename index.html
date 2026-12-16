@@ -10,90 +10,89 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --crema:#EDE6D6; --crema-fosc:#E2D9C4; --tinta:#1A1A1A; --vermell:#C8372D; --suau:#6b6558; --blanc:#FBFAF6;
-  --max:1040px;
+  --negre:#141C19; --suau:#55625D; --acc:#6F807B; --acc-fosc:#3F4D49; --menta:#82BFAE; --corall:#FF8F6E; --rosa:#AA8B82; --cel:#6EFFD7;
+  --fons:#F5F8F6; --fons2:#E8EFEC; --blanc:#FFFFFF; --linia:#CBD6D1; --max:1040px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--crema);color:var(--tinta);font-family:'Montserrat',system-ui,sans-serif;font-weight:400;line-height:1.65;font-size:18px}
+body{margin:0;background:var(--fons);color:var(--negre);font-family:'Montserrat',system-ui,sans-serif;font-weight:400;line-height:1.65;font-size:18px}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.marca{font-weight:800;letter-spacing:.01em;text-decoration:none;font-size:20px}
-.marca i{color:var(--vermell);font-style:normal}
-nav a{margin-left:22px;text-decoration:none;font-size:15px;font-weight:600;padding:10px 0;display:inline-block}
-nav a:hover{color:var(--vermell)}
-/* hero */
-.hero{padding:56px 0 88px}
-.hero h1{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;font-size:clamp(54px,11vw,128px);margin:0 0 28px;letter-spacing:.005em}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.marca{font-weight:800;letter-spacing:.01em;text-decoration:none;font-size:22px;color:var(--negre)}
+.marca i{color:var(--acc);font-style:normal}
+nav a{margin-left:24px;text-decoration:none;font-size:15px;font-weight:600;padding:10px 0;display:inline-block;color:var(--negre)}
+nav a:hover{color:var(--acc-fosc);text-decoration:underline;text-decoration-color:var(--corall);text-decoration-thickness:3px;text-underline-offset:6px}
+.hero{padding:56px 0 96px}
+.hero h1{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1;font-size:clamp(52px,10vw,116px);margin:0 0 32px}
 .hero h1 span{display:block}
-.hero p{max-width:34em;font-size:clamp(18px,2.2vw,22px);margin:0 0 34px}
-.btns{display:flex;flex-wrap:wrap;gap:14px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;font:600 16px 'Montserrat',sans-serif;text-decoration:none;border:2px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
-.btn.pl{background:var(--tinta);color:var(--crema)}
-.btn:hover{background:var(--vermell);border-color:var(--vermell);color:var(--blanc)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--vermell);outline-offset:2px}
-section{padding:72px 0;border-top:1px solid #cfc6b0}
-h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,5vw,54px);line-height:1.05;margin:0 0 22px}
-.dues{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.hero h1 span:last-child{color:var(--acc)}
+.hero p{max-width:34em;font-size:clamp(18px,2.2vw,21px);margin:0 0 40px;color:var(--suau)}
+.btns{display:flex;flex-wrap:wrap;gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;font:600 16px 'Montserrat',sans-serif;text-decoration:none;border:2px solid var(--negre);background:transparent;color:var(--negre);cursor:pointer;border-radius:4px}
+.btn.pl{background:var(--negre);color:var(--fons)}
+.btn:hover{background:var(--corall);border-color:var(--corall);color:var(--negre)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section{padding:80px 0;border-top:1px solid var(--linia)}
+h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,5vw,52px);line-height:1.08;margin:0 0 24px}
+.dues{display:grid;grid-template-columns:1fr 1fr;gap:64px}
 .dues p{margin:0 0 1em}
 .idees{list-style:none;padding:0;margin:0}
-.idees li{padding:16px 0;border-bottom:1px solid #cfc6b0}
-.idees li:first-child{border-top:1px solid #cfc6b0}
+.idees li{padding:20px 0 20px 20px;border-bottom:1px solid var(--linia);border-left:4px solid var(--menta)}
+.idees li:first-child{border-top:1px solid var(--linia)}
 .idees b{display:block}
-/* galeria */
-.nota{color:var(--suau);font-size:15px;max-width:40em}
-.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.nota{color:var(--suau);font-size:16px;max-width:40em;margin:0}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
 .g{margin:0}
-.g .foto{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.g img{width:88%;height:auto;display:block}
-.g.c .foto{background:#FAF9F4}.g.r .foto{background:#EFEBDD}.g.j .foto{background:#141414}
-.g figcaption{padding:12px 2px 0;font-size:15px}
-.g figcaption b{display:block;font-size:16px}
-.g .tria{font-size:14px;color:var(--suau)}
-/* formulari */
-form{background:var(--blanc);padding:34px;margin-top:28px}
-.fila{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
-.camp{margin-bottom:20px}
-input,select,textarea{width:100%;font:400 17px 'Montserrat',sans-serif;padding:12px 14px;min-height:48px;border:2px solid #b9b09a;background:#fff;color:var(--tinta);border-radius:0}
-textarea{min-height:96px;resize:vertical}
-.ajuda{font-size:14px;color:var(--suau);margin-top:6px}
-.preu{margin:6px 0 24px;padding:24px;background:var(--crema);border-left:6px solid var(--vermell)}
-.preu .xifra{font-family:'Anton',Impact,sans-serif;font-size:clamp(34px,6vw,52px);line-height:1.1}
-.preu small{display:block;color:var(--suau);font-size:14px;margin-top:8px}
-.et{display:block;font-weight:600;font-size:15px;margin:0 0 8px}
+.g .foto{aspect-ratio:4/5;overflow:hidden;background:var(--fons2);border-radius:4px}
+.g img{width:100%;height:100%;object-fit:cover;display:block}
+.g figcaption{padding:14px 2px 0;font-size:15px;color:var(--suau)}
+.g figcaption b{display:block;font-size:16px;color:var(--negre)}
+.cred{margin-top:24px;font-size:13px;color:var(--suau)}
+form{background:var(--blanc);padding:40px;margin-top:40px;max-width:800px;border:1px solid var(--linia);border-radius:6px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 8px}
+.camp{margin-bottom:28px;min-width:0}
+input,select,textarea{width:100%;font:400 17px 'Montserrat',sans-serif;padding:12px 14px;min-height:52px;border:2px solid var(--linia);background:#fff;color:var(--negre);border-radius:4px}
+input:hover,textarea:hover{border-color:var(--acc)}
+textarea{min-height:112px;resize:vertical}
+.ajuda{font-size:14px;color:var(--suau);margin-top:8px}
+.preu{margin:8px 0 36px;padding:24px 28px;background:var(--fons2);border-left:6px solid var(--corall);border-radius:0 4px 4px 0}
+.preu .xifra{font-family:'Anton',Impact,sans-serif;font-size:clamp(32px,6vw,48px);line-height:1.15}
+.preu small{display:block;color:var(--suau);font-size:14px;margin-top:10px;line-height:1.55}
+.et{display:block;font-weight:600;font-size:15px;margin:0 0 10px}
 .opts{display:flex;flex-wrap:wrap;gap:10px}
-.op{min-height:48px;padding:10px 20px;font:600 16px 'Montserrat',sans-serif;border:2px solid #b9b09a;background:#fff;color:var(--tinta);cursor:pointer}
-.op.on{background:var(--tinta);border-color:var(--tinta);color:var(--crema)}
-.op:hover{border-color:var(--vermell)}
-.op:focus-visible{outline:3px solid var(--vermell);outline-offset:2px}
-input[type=range]{padding:0;min-height:44px;border:0;background:transparent;accent-color:var(--vermell);height:44px}
-.uout{font-family:'Anton',Impact,sans-serif;font-size:28px;margin-left:10px;color:var(--vermell);font-weight:400}
-.marques{display:flex;justify-content:space-between;font-size:13px;color:var(--suau)}
+.op{min-height:48px;padding:10px 20px;font:600 16px 'Montserrat',sans-serif;border:2px solid var(--linia);background:#fff;color:var(--negre);cursor:pointer;border-radius:4px}
+.op.on{background:var(--acc-fosc);border-color:var(--acc-fosc);color:#fff}
+.op:hover{border-color:var(--acc)}
+.op:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input[type=range]{padding:0;min-height:44px;border:0;background:transparent;accent-color:var(--acc);height:44px;cursor:pointer}
+.uout{font-family:'Anton',Impact,sans-serif;font-size:28px;margin-left:10px;color:var(--acc-fosc);font-weight:400}
+.marques{display:flex;justify-content:space-between;font-size:13px;color:var(--suau);padding:0 4px}
 [hidden]{display:none!important}
 .ocult{display:none}
 .hp{position:absolute;left:-9999px}
-.ok{padding:18px;background:#e7efe0;border-left:6px solid #4f7a3a;margin-top:18px}
-/* trucada */
-.trucada{background:var(--tinta);color:var(--crema);border-top:none}
-.trucada .btn{border-color:var(--crema);color:var(--crema)}
-.trucada .btn.pl{background:var(--crema);color:var(--tinta)}
-.trucada .btn:hover{background:var(--vermell);border-color:var(--vermell);color:var(--blanc)}
+.ok{padding:18px 20px;background:#E3F3EE;border-left:6px solid var(--menta);margin-top:20px;border-radius:0 4px 4px 0}
+.trucada{background:var(--negre);color:var(--fons);border-top:none}
+.trucada p{color:#C9D3CF}
+.trucada .btn{border-color:var(--fons);color:var(--fons)}
+.trucada .btn.pl{background:var(--menta);border-color:var(--menta);color:var(--negre)}
+.trucada .btn:hover{background:var(--corall);border-color:var(--corall);color:var(--negre)}
 footer{padding:40px 0 56px;color:var(--suau);font-size:15px}
-footer a{color:var(--tinta)}
+footer a{color:var(--negre)}
 @media (max-width:760px){
   header.top{flex-direction:column;align-items:flex-start;gap:4px}
   .marca{white-space:nowrap}
-  nav a{margin:0 18px 0 0}
+  nav a{margin:0 20px 0 0}
   input[type=date]{-webkit-appearance:none;appearance:none;min-width:0;max-width:100%;display:block}
-  .camp{min-width:0}
   body{font-size:17px}
+  section{padding:56px 0}
   .dues,.fila{grid-template-columns:1fr;gap:0}
   .dues{gap:32px}
-  .galeria{grid-template-columns:1fr}
-  form{padding:22px}
-  .hero{padding:32px 0 56px}
+  .galeria{grid-template-columns:1fr;gap:32px}
+  form{padding:24px}
+  .hero{padding:32px 0 64px}
+  .btns .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -101,7 +100,7 @@ footer a{color:var(--tinta)}
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="marca" href="#">La Camisa<i>nta</i></a>
+    <a class="marca" href="#">La Cami<i>santa</i></a>
     <nav><a href="#proyectos">Proyectos</a><a href="#presupuesto">Presupuesto</a><a href="#videollamada">Hablamos</a></nav>
   </header>
 
@@ -129,16 +128,17 @@ footer a{color:var(--tinta)}
 </div></section>
 
 <section id="proyectos"><div class="wrap">
-  <h2>Proyectos anteriores</h2>
-  <p class="nota">Propuestas de diseño para tres tipos de grupo. Cada proyecto es a medida: texto, versículo, colores y tamaño los elegís vosotros.</p>
+  <h2>Ideas para vuestro grupo</h2>
+  <p class="nota">Ejemplos de camisetas estampadas para inspirarnos. Cada proyecto es a medida: texto, versículo, colores y tamaño los elegís vosotros, y os preparo una propuesta de diseño sin compromiso.</p>
   <div class="galeria">
-    <figure class="g c"><div class="foto"><img src="img/colonies_esquena.png" alt="Camiseta blanca con «Junts, millor.» en rojo y Eclesiastés 4:9" loading="lazy"></div>
-      <figcaption><b>Colonias</b>«Junts, millor.» · Eclesiastés 4:9</figcaption></figure>
-    <figure class="g r"><div class="foto"><img src="img/retir_esquena.png" alt="Camiseta crema con «Aquí i ara.» en vertical y Mateo 6:34" loading="lazy"></div>
-      <figcaption><b>Retiro</b>«Aquí i ara.» · Mateo 6:34</figcaption></figure>
-    <figure class="g j"><div class="foto"><img src="img/joves_esquena.png" alt="Camiseta negra con «Ni idea. Confío.» y Proverbios 3:5" loading="lazy"></div>
-      <figcaption style="color:var(--tinta)"><b>Jóvenes</b>«Ni idea. Confío.» · Proverbios 3:5</figcaption></figure>
+    <figure class="g"><div class="foto"><img src="img/ejemplo1.jpg" alt="Dos personas de espaldas con camisetas estampadas, una blanca y otra azul marino" loading="lazy"></div>
+      <figcaption><b>Estampado en la espalda</b>Mismo diseño en distintos colores de camiseta</figcaption></figure>
+    <figure class="g"><div class="foto"><img src="img/ejemplo2.jpg" alt="Joven con camiseta clara oversize con dibujo en el pecho" loading="lazy"></div>
+      <figcaption><b>Oversize con dibujo</b>Una tinta, corte cómodo para todo el día</figcaption></figure>
+    <figure class="g"><div class="foto"><img src="img/ejemplo3.jpg" alt="Joven con camiseta negra con un diseño de colores vivos" loading="lazy"></div>
+      <figcaption><b>Diseño a todo color</b>Para un grupo de jóvenes con carácter</figcaption></figure>
   </div>
+  <p class="cred">Fotografías de ejemplo: Pexels. Los diseños de vuestro grupo se mostrarán aquí cuando tengamos las primeras fotos reales.</p>
 </div></section>
 
 <section id="presupuesto"><div class="wrap">
@@ -167,9 +167,9 @@ footer a{color:var(--tinta)}
         <button type="button" class="op" data-v="3">3 o más</button>
       </div></div>
     <div class="camp"><label for="unidades">¿Cuántas unidades? <output id="uout" class="uout">25</output></label>
-      <input id="unidades" type="range" min="1" max="200" value="25" step="1">
-      <div class="marques"><span>1</span><span>50</span><span>100</span><span>150</span><span>200+</span></div>
-      <div class="ajuda">Desde 10 unidades hay descuento por cantidad. Para más de 200, escribidme.</div></div>
+      <input id="unidades" type="range" min="1" max="100" value="25" step="1">
+      <div class="marques"><span>1</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+      <div class="ajuda">Desde 10 unidades hay descuento por cantidad. Para más de 100 camisetas, escribidme y os hago precio.</div></div>
 
     <div class="preu" id="preu" aria-live="polite">
       <div class="xifra" id="xifra">—</div>
@@ -189,7 +189,7 @@ footer a{color:var(--tinta)}
     <input class="hp" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button class="btn pl" type="submit">Enviar la solicitud</button>
     <div class="ok ocult" id="ok" role="status">Recibido. Te escribo en un día o dos con una propuesta. ¡Bendiciones!</div>
-    <div class="ajuda" id="err" style="color:var(--vermell)"></div>
+    <div class="ajuda" id="err" style="color:#B3261E"></div>
   </form>
 </div></section>
 
@@ -233,12 +233,12 @@ const $ = id => document.getElementById(id);
 const eur = n => n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
 function calc(){
   const u = parseInt($('unidades').value)||1;
-  $('uout').textContent = u>=200 ? '200+' : u;
+  $('uout').textContent = u;
   const pu = Math.ceil(preuUnitat(sel.prenda,sel.lloc,u,sel.tintes)*2)/2;
   const tot = pu*u;
   const pre = sel.lloc==='o' ? 'Desde ' : 'Unos ';
   $('xifra').textContent = pre + eur(pu) + ' / unidad';
-  $('detall').textContent = (u>=200?'200 o más':u)+' '+NOM[sel.prenda]+', '+LLOC[sel.lloc].toLowerCase()+', '+sel.tintes+(sel.tintes==='3'?' o más':'')+' tinta'+(sel.tintes==='1'?'':'s')+': aproximadamente '+eur(tot)+' en total. Es una cifra orientativa; el precio final depende del diseño y os lo confirmo con una propuesta cerrada.';
+  $('detall').textContent = u+' '+NOM[sel.prenda]+', '+LLOC[sel.lloc].toLowerCase()+', '+sel.tintes+(sel.tintes==='3'?' o más':'')+' tinta'+(sel.tintes==='1'?'':'s')+': aproximadamente '+eur(tot)+' en total. Es una cifra orientativa; el precio final depende del diseño y os lo confirmo con una propuesta cerrada.';
   $('ajO').hidden = sel.lloc!=='o';
   return {u,pu,tot};
 }
