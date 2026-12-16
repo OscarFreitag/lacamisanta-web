@@ -83,11 +83,15 @@ input[type=range]{padding:0;min-height:44px;border:0;background:transparent;acce
 footer{padding:40px 0 56px;color:var(--suau);font-size:15px}
 footer a{color:var(--tinta)}
 @media (max-width:760px){
+  header.top{flex-direction:column;align-items:flex-start;gap:4px}
+  .marca{white-space:nowrap}
+  nav a{margin:0 18px 0 0}
+  input[type=date]{-webkit-appearance:none;appearance:none;min-width:0;max-width:100%;display:block}
+  .camp{min-width:0}
   body{font-size:17px}
   .dues,.fila{grid-template-columns:1fr;gap:0}
   .dues{gap:32px}
   .galeria{grid-template-columns:1fr}
-  nav a{margin-left:14px}
   form{padding:22px}
   .hero{padding:32px 0 56px}
 }
