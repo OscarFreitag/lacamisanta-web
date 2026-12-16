@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Camisanta · Camisetas para campamentos y retiros</title>
+<meta name="description" content="Camisetas a medida para campamentos, retiros y convivencias de iglesias. Propuesta de diseño sin compromiso y presupuesto orientativo al momento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crema:#EDE6D6; --crema-fosc:#E2D9C4; --tinta:#1A1A1A; --vermell:#C8372D; --suau:#6b6558; --blanc:#FBFAF6;
+  --max:1040px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);font-family:'Montserrat',system-ui,sans-serif;font-weight:400;line-height:1.65;font-size:18px}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.marca{font-weight:800;letter-spacing:.01em;text-decoration:none;font-size:20px}
+.marca i{color:var(--vermell);font-style:normal}
+nav a{margin-left:22px;text-decoration:none;font-size:15px;font-weight:600;padding:10px 0;display:inline-block}
+nav a:hover{color:var(--vermell)}
+/* hero */
+.hero{padding:56px 0 88px}
+.hero h1{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;font-size:clamp(54px,11vw,128px);margin:0 0 28px;letter-spacing:.005em}
+.hero h1 span{display:block}
+.hero p{max-width:34em;font-size:clamp(18px,2.2vw,22px);margin:0 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;font:600 16px 'Montserrat',sans-serif;text-decoration:none;border:2px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
+.btn.pl{background:var(--tinta);color:var(--crema)}
+.btn:hover{background:var(--vermell);border-color:var(--vermell);color:var(--blanc)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--vermell);outline-offset:2px}
+section{padding:72px 0;border-top:1px solid #cfc6b0}
+h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,5vw,54px);line-height:1.05;margin:0 0 22px}
+.dues{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.dues p{margin:0 0 1em}
+.idees{list-style:none;padding:0;margin:0}
+.idees li{padding:16px 0;border-bottom:1px solid #cfc6b0}
+.idees li:first-child{border-top:1px solid #cfc6b0}
+.idees b{display:block}
+/* galeria */
+.nota{color:var(--suau);font-size:15px;max-width:40em}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.g{margin:0}
+.g .foto{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.g img{width:88%;height:auto;display:block}
+.g.c .foto{background:#FAF9F4}.g.r .foto{background:#EFEBDD}.g.j .foto{background:#141414}
+.g figcaption{padding:12px 2px 0;font-size:15px}
+.g figcaption b{display:block;font-size:16px}
+.g .tria{font-size:14px;color:var(--suau)}
+/* formulari */
+form{background:var(--blanc);padding:34px;margin-top:28px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+.camp{margin-bottom:20px}
+input,select,textarea{width:100%;font:400 17px 'Montserrat',sans-serif;padding:12px 14px;min-height:48px;border:2px solid #b9b09a;background:#fff;color:var(--tinta);border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.ajuda{font-size:14px;color:var(--suau);margin-top:6px}
+.preu{margin:6px 0 24px;padding:24px;background:var(--crema);border-left:6px solid var(--vermell)}
+.preu .xifra{font-family:'Anton',Impact,sans-serif;font-size:clamp(34px,6vw,52px);line-height:1.1}
+.preu small{display:block;color:var(--suau);font-size:14px;margin-top:8px}
+.et{display:block;font-weight:600;font-size:15px;margin:0 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.op{min-height:48px;padding:10px 20px;font:600 16px 'Montserrat',sans-serif;border:2px solid #b9b09a;background:#fff;color:var(--tinta);cursor:pointer}
+.op.on{background:var(--tinta);border-color:var(--tinta);color:var(--crema)}
+.op:hover{border-color:var(--vermell)}
+.op:focus-visible{outline:3px solid var(--vermell);outline-offset:2px}
+input[type=range]{padding:0;min-height:44px;border:0;background:transparent;accent-color:var(--vermell);height:44px}
+.uout{font-family:'Anton',Impact,sans-serif;font-size:28px;margin-left:10px;color:var(--vermell);font-weight:400}
+.marques{display:flex;justify-content:space-between;font-size:13px;color:var(--suau)}
+[hidden]{display:none!important}
+.ocult{display:none}
+.hp{position:absolute;left:-9999px}
+.ok{padding:18px;background:#e7efe0;border-left:6px solid #4f7a3a;margin-top:18px}
+/* trucada */
+.trucada{background:var(--tinta);color:var(--crema);border-top:none}
+.trucada .btn{border-color:var(--crema);color:var(--crema)}
+.trucada .btn.pl{background:var(--crema);color:var(--tinta)}
+.trucada .btn:hover{background:var(--vermell);border-color:var(--vermell);color:var(--blanc)}
+footer{padding:40px 0 56px;color:var(--suau);font-size:15px}
+footer a{color:var(--tinta)}
+@media (max-width:760px){
+  body{font-size:17px}
+  .dues,.fila{grid-template-columns:1fr;gap:0}
+  .dues{gap:32px}
+  .galeria{grid-template-columns:1fr}
+  nav a{margin-left:14px}
+  form{padding:22px}
+  .hero{padding:32px 0 56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="marca" href="#">La Camisa<i>nta</i></a>
+    <nav><a href="#proyectos">Proyectos</a><a href="#presupuesto">Presupuesto</a><a href="#videollamada">Hablamos</a></nav>
+  </header>
+
+  <div class="hero">
+    <h1><span>Camisetas</span><span>con algo</span><span>que decir.</span></h1>
+    <p>Hacemos camisetas para los campamentos, retiros y convivencias de iglesias. Margen ajustado, buena calidad y un diseño pensado para vuestro grupo, para que podáis destinar más recursos al ministerio.</p>
+    <div class="btns">
+      <a class="btn pl" href="#presupuesto">Calcular un presupuesto</a>
+      <a class="btn" href="#videollamada">Hablamos por videollamada</a>
+    </div>
+  </div>
+</div>
+
+<section id="quienes"><div class="wrap dues">
+  <div>
+    <h2>Quiénes somos</h2>
+    <p>Soy Oscar Freitag, de Terrassa. Estoy metido en la vida de iglesia desde hace años y sé lo que cuesta organizar un campamento: las camisetas no deberían ser una preocupación más.</p>
+    <p>Por eso lo hago simple: me contáis qué os imagináis, os preparo una propuesta de diseño sin compromiso y, si os convence, nos ponemos con ello.</p>
+  </div>
+  <ul class="idees">
+    <li><b>Propuesta de diseño sin compromiso</b>Si no os gusta, no pagáis nada.</li>
+    <li><b>Precio claro desde el principio</b>Descuento por cantidad a partir de 10 camisetas.</li>
+    <li><b>A tiempo para vuestra fecha</b>Para Semana Santa, cerramos antes del 15 de febrero.</li>
+  </ul>
+</div></section>
+
+<section id="proyectos"><div class="wrap">
+  <h2>Proyectos anteriores</h2>
+  <p class="nota">Propuestas de diseño para tres tipos de grupo. Cada proyecto es a medida: texto, versículo, colores y tamaño los elegís vosotros.</p>
+  <div class="galeria">
+    <figure class="g c"><div class="foto"><img src="img/colonies_esquena.png" alt="Camiseta blanca con «Junts, millor.» en rojo y Eclesiastés 4:9" loading="lazy"></div>
+      <figcaption><b>Colonias</b>«Junts, millor.» · Eclesiastés 4:9</figcaption></figure>
+    <figure class="g r"><div class="foto"><img src="img/retir_esquena.png" alt="Camiseta crema con «Aquí i ara.» en vertical y Mateo 6:34" loading="lazy"></div>
+      <figcaption><b>Retiro</b>«Aquí i ara.» · Mateo 6:34</figcaption></figure>
+    <figure class="g j"><div class="foto"><img src="img/joves_esquena.png" alt="Camiseta negra con «Ni idea. Confío.» y Proverbios 3:5" loading="lazy"></div>
+      <figcaption style="color:var(--tinta)"><b>Jóvenes</b>«Ni idea. Confío.» · Proverbios 3:5</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="presupuesto"><div class="wrap">
+  <h2>¿Cuánto costaría?</h2>
+  <p class="nota">Rellenad esto y veréis un precio orientativo al momento. Cuando lo enviéis, os respondo en un día o dos con una propuesta cerrada.</p>
+
+  <form id="f" novalidate>
+    <div class="camp"><span class="et">Prenda</span>
+      <div class="opts" data-g="prenda">
+        <button type="button" class="op on" data-v="sam">Camiseta</button>
+        <button type="button" class="op" data-v="ove">Oversize</button>
+        <button type="button" class="op" data-v="des">Sudadera</button>
+      </div></div>
+    <div class="camp"><span class="et">¿Dónde queréis la impresión?</span>
+      <div class="opts" data-g="lloc">
+        <button type="button" class="op" data-v="d">Delante</button>
+        <button type="button" class="op" data-v="t">Detrás</button>
+        <button type="button" class="op on" data-v="dt">Delante y detrás</button>
+        <button type="button" class="op" data-v="o">Otros</button>
+      </div>
+      <div class="ajuda" id="ajO" hidden>Mangas, cuello, bolsillo… Lo vemos juntos; el precio es una estimación.</div></div>
+    <div class="camp"><span class="et">¿Cuántas tintas (colores)?</span>
+      <div class="opts" data-g="tintes">
+        <button type="button" class="op" data-v="1">1 tinta</button>
+        <button type="button" class="op on" data-v="2">2 tintas</button>
+        <button type="button" class="op" data-v="3">3 o más</button>
+      </div></div>
+    <div class="camp"><label for="unidades">¿Cuántas unidades? <output id="uout" class="uout">25</output></label>
+      <input id="unidades" type="range" min="1" max="200" value="25" step="1">
+      <div class="marques"><span>1</span><span>50</span><span>100</span><span>150</span><span>200+</span></div>
+      <div class="ajuda">Desde 10 unidades hay descuento por cantidad. Para más de 200, escribidme.</div></div>
+
+    <div class="preu" id="preu" aria-live="polite">
+      <div class="xifra" id="xifra">—</div>
+      <small id="detall"></small>
+    </div>
+
+    <div class="fila">
+      <div class="camp"><label for="nom">Tu nombre</label><input id="nom" autocomplete="name" required></div>
+      <div class="camp"><label for="igl">Iglesia o grupo</label><input id="igl" autocomplete="organization"></div>
+    </div>
+    <div class="fila">
+      <div class="camp"><label for="mail">Correo electrónico</label><input id="mail" type="email" autocomplete="email" required></div>
+      <div class="camp"><label for="data">Fecha del evento</label><input id="data" type="date"></div>
+    </div>
+    <div class="camp"><label for="idea">¿Qué idea tenéis en mente?</label>
+      <textarea id="idea" placeholder="Un lema, un versículo, colores… o nada todavía, y lo pensamos juntos."></textarea></div>
+    <input class="hp" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn pl" type="submit">Enviar la solicitud</button>
+    <div class="ok ocult" id="ok" role="status">Recibido. Te escribo en un día o dos con una propuesta. ¡Bendiciones!</div>
+    <div class="ajuda" id="err" style="color:var(--vermell)"></div>
+  </form>
+</div></section>
+
+<section id="videollamada" class="trucada"><div class="wrap dues">
+  <div>
+    <h2>¿Lo hablamos?</h2>
+    <p>Una videollamada de 20 minutos basta para ver qué necesitáis, ponerle fecha y resolver dudas. Sin compromiso.</p>
+  </div>
+  <div style="align-self:center">
+    <a class="btn pl" id="cita" href="#" rel="noopener">Reservar videollamada</a>
+    <p class="nota" style="color:#b9b09a;margin-top:18px">También podéis escribirme: <a href="mailto:info@lacamisanta.com">info@lacamisanta.com</a> · 654 228 559</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">La Camisanta · lacamisanta.com · <a href="mailto:info@lacamisanta.com">info@lacamisanta.com</a><br>
+Los datos del formulario solo se usan para responderte. No los compartimos con nadie.</div></footer>
+
+<script>
+/* ===== Configuració (la resta no cal tocar-la) ===== */
+const CONFIG = {
+  CITA_URL: "",        // enllaç de les cites de Google Calendar
+  FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLScQ-qS_NBD1zVtz6algzuWwwY9zOtu8YoVK7-m3JlKnBksRYA/formResponse",
+  INFLAT: 1.12         // marge de seguretat sobre el full de preus: deixa espai per a descomptes
+};
+/* Cost per unitat (peça + estampat) del full de càlcul; preu base = cost × 2,2 */
+const COST = { sam:{d:6.593309091,t:7.509672727,dt:9.800581818},
+               ove:{d:9.438109091,t:10.35447273,dt:12.64538182},
+               des:{d:12.98850909,t:13.90487273,dt:16.19578182} };
+const NOM = {sam:"camisetas",ove:"camisetas oversize",des:"sudaderas"};
+const LLOC = {d:"Delante",t:"Detrás",dt:"Delante y detrás",o:"Otros (a consultar)"};
+const TINT = {1:0.97, 2:1.00, 3:1.04};  /* 1 tinta -3%, 2 tintes base, 3+ tintes +4% (decidit per Oscar 16/12) */
+const ALTRES_EXTRA = 2.5;               /* € per unitat sobre davant+darrere */
+const sel = {prenda:'sam', lloc:'dt', tintes:'2'};
+function preuUnitat(p,l,u,t){
+  const dto = u>=10 ? Math.min(0.2, 0.01*(u-9)) : 0;
+  const base = l==='o' ? COST[p].dt + ALTRES_EXTRA/2.2 : COST[p][l];
+  const net = base*2.2*(1-dto)*TINT[t];
+  return Math.ceil(net*10-1e-9)/10 * CONFIG.INFLAT;
+}
+const $ = id => document.getElementById(id);
+const eur = n => n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+function calc(){
+  const u = parseInt($('unidades').value)||1;
+  $('uout').textContent = u>=200 ? '200+' : u;
+  const pu = Math.ceil(preuUnitat(sel.prenda,sel.lloc,u,sel.tintes)*2)/2;
+  const tot = pu*u;
+  const pre = sel.lloc==='o' ? 'Desde ' : 'Unos ';
+  $('xifra').textContent = pre + eur(pu) + ' / unidad';
+  $('detall').textContent = (u>=200?'200 o más':u)+' '+NOM[sel.prenda]+', '+LLOC[sel.lloc].toLowerCase()+', '+sel.tintes+(sel.tintes==='3'?' o más':'')+' tinta'+(sel.tintes==='1'?'':'s')+': aproximadamente '+eur(tot)+' en total. Es una cifra orientativa; el precio final depende del diseño y os lo confirmo con una propuesta cerrada.';
+  $('ajO').hidden = sel.lloc!=='o';
+  return {u,pu,tot};
+}
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{
+  const b=e.target.closest('.op'); if(!b) return;
+  g.querySelectorAll('.op').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false')});
+  b.classList.add('on'); b.setAttribute('aria-pressed','true'); sel[g.dataset.g]=b.dataset.v; calc();
+}));
+document.querySelectorAll('.op').forEach(b=>b.setAttribute('aria-pressed',b.classList.contains('on')));
+$('unidades').addEventListener('input',calc);
+calc();
+$('cita').addEventListener('click',e=>{
+  if(!CONFIG.CITA_URL){ e.preventDefault(); location.href='mailto:info@lacamisanta.com?subject=Videollamada&body=Hola%20Oscar,%20nos%20gustar%C3%ADa%20hacer%20una%20videollamada.%20Podemos%20los%20d%C3%ADas...'; }
+  else $('cita').href=CONFIG.CITA_URL;
+});
+if(CONFIG.CITA_URL) $('cita').href=CONFIG.CITA_URL, $('cita').target='_blank';
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault(); $('err').textContent='';
+  if($('web').value) return;
+  if(!$('nom').value.trim() || !/^\S+@\S+\.\S+$/.test($('mail').value)){ $('err').textContent='Falta tu nombre y un correo válido para poder responderte.'; return; }
+  const c = calc();
+  const dades = {
+    'entry.986575546':$('nom').value, 'entry.1758810225':$('igl').value, 'entry.279697666':$('mail').value,
+    'entry.563479125':$('data').value, 'entry.32307538':NOM[sel.prenda],
+    'entry.349288785':LLOC[sel.lloc], 'entry.1764358006':sel.tintes,
+    'entry.1314676917':c.u, 'entry.1164978768':'~'+c.pu+' €/ud · ~'+c.tot+' € total',
+    'entry.1599220410':$('idea').value };
+  try{
+    if(!CONFIG.FORM_URL) throw new Error('sense destí');
+    await fetch(CONFIG.FORM_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(dades)});
+    $('ok').classList.remove('ocult'); $('f').reset();
+  }catch(_){
+    const cos = 'Nombre: '+$('nom').value+'\nIglesia: '+$('igl').value+'\nCorreo: '+$('mail').value+'\nFecha: '+$('data').value+'\n'+$('detall').textContent+'\nIdea: '+$('idea').value;
+    location.href='mailto:info@lacamisanta.com?subject='+encodeURIComponent('Solicitud de presupuesto')+'&body='+encodeURIComponent(cos);
+  }
+});
+</script>
+</body>
+</html>
