@@ -109,7 +109,7 @@ footer a{color:var(--negre)}
     <p>Hacemos camisetas para los campamentos, retiros y convivencias de iglesias. Margen ajustado, buena calidad y un diseño pensado para vuestro grupo, para que podáis destinar más recursos al ministerio.</p>
     <div class="btns">
       <a class="btn pl" href="#presupuesto">Calcular un presupuesto</a>
-      <a class="btn" href="https://wa.me/34654228559?text=Hola%20Oscar%2C%20te%20cuento%20qu%C3%A9%20tenemos%20en%20mente" target="_blank" rel="noopener">Cuéntame qué tenéis en mente</a>
+      <a class="btn" href="#videollamada">Hablamos por videollamada</a>
     </div>
   </div>
 </div>
@@ -154,16 +154,16 @@ footer a{color:var(--negre)}
       </div></div>
     <div class="camp"><span class="et">¿Dónde queréis la impresión?</span>
       <div class="opts" data-g="lloc">
-        <button type="button" class="op on" data-v="d">Delante</button>
+        <button type="button" class="op" data-v="d">Delante</button>
         <button type="button" class="op" data-v="t">Detrás</button>
-        <button type="button" class="op" data-v="dt">Delante y detrás</button>
+        <button type="button" class="op on" data-v="dt">Delante y detrás</button>
         <button type="button" class="op" data-v="o">Otros</button>
       </div>
       <div class="ajuda" id="ajO" hidden>Mangas, cuello, bolsillo… Lo vemos juntos; el precio es una estimación.</div></div>
     <div class="camp"><span class="et">¿Cuántas tintas (colores)?</span>
       <div class="opts" data-g="tintes">
-        <button type="button" class="op on" data-v="1">1 tinta</button>
-        <button type="button" class="op" data-v="2">2 tintas</button>
+        <button type="button" class="op" data-v="1">1 tinta</button>
+        <button type="button" class="op on" data-v="2">2 tintas</button>
         <button type="button" class="op" data-v="3">3 o más</button>
       </div></div>
     <div class="camp"><label for="unidades">¿Cuántas unidades? <output id="uout" class="uout">25</output></label>
@@ -199,8 +199,7 @@ footer a{color:var(--negre)}
     <p>Una videollamada de 20 minutos basta para ver qué necesitáis, ponerle fecha y resolver dudas. Sin compromiso.</p>
   </div>
   <div style="align-self:center">
-    <a class="btn pl" href="https://wa.me/34654228559?text=Hola%20Oscar%2C%20te%20cuento%20qu%C3%A9%20tenemos%20en%20mente" target="_blank" rel="noopener">Cuéntame qué tenéis en mente (WhatsApp)</a>
-    <p style="margin:18px 0 0"><a class="btn" id="cita" href="#" rel="noopener">O reserva una videollamada de 20 min</a></p>
+    <a class="btn pl" id="cita" href="#" rel="noopener">Reservar videollamada</a>
     <p class="nota" style="color:#b9b09a;margin-top:18px">También podéis escribirme: <a href="mailto:info@lacamisanta.com">info@lacamisanta.com</a> · 654 228 559</p>
   </div>
 </div></section>
@@ -223,7 +222,7 @@ const NOM = {sam:"camisetas",ove:"camisetas oversize",des:"sudaderas"};
 const LLOC = {d:"Delante",t:"Detrás",dt:"Delante y detrás",o:"Otros (a consultar)"};
 const TINT = {1:0.97, 2:1.00, 3:1.04};  /* 1 tinta -3%, 2 tintes base, 3+ tintes +4% (decidit per Oscar 16/12) */
 const ALTRES_EXTRA = 2.5;               /* € per unitat sobre davant+darrere */
-const sel = {prenda:'sam', lloc:'d', tintes:'1'};
+const sel = {prenda:'sam', lloc:'dt', tintes:'2'};
 function preuUnitat(p,l,u,t){
   const dto = u>=10 ? Math.min(0.2, 0.01*(u-9)) : 0;
   const base = l==='o' ? COST[p].dt + ALTRES_EXTRA/2.2 : COST[p][l];
