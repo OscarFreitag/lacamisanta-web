@@ -281,9 +281,9 @@ section,.concepts,.quote,.about,.contact{padding-top:48px;padding-bottom:48px}
 <section id="presupuesto" class="quote"><div class="wrap"><div class="section-intro"><h2>¿Cuánto costaría?</h2><p>Una estimación orientativa, sin dejar datos. Si os encaja, hablamos y os doy el precio definitivo.</p></div><div class="quote-grid"><div class="stage"><div class="stage-img"><img id="gimg" src="img/prendas/TSRA190_WH.jpg" alt="Camiseta" width="560" height="700"></div><div class="stage-color"><p class="cname" id="cname"></p><div class="dots" id="dots" role="group" aria-label="Colores disponibles"></div><button type="button" class="linkbtn" id="more" hidden></button></div><p class="stage-note">Foto de la prenda lisa. Tu diseño te lo enseño en un boceto antes de imprimir.</p></div><div class="side"><div class="controls" id="config">
 <fieldset><legend>Tipo de prenda</legend><div class="choices"><label class="choice"><input type="radio" name="garment" value="sam" checked><span>Camiseta</span></label><label class="choice"><input type="radio" name="garment" value="ove"><span>Oversize</span></label><label class="choice"><input type="radio" name="garment" value="des"><span>Sudadera</span></label></div></fieldset>
 
-<fieldset><legend>¿Dónde quieres el estampado?</legend><div class="choices"><label class="choice"><input type="radio" name="faces" value="1" checked><span>Solo delante</span></label><label class="choice"><input type="radio" name="faces" value="2"><span>Delante y detrás</span></label></div></fieldset>
-<fieldset><legend>Tamaño del estampado delante</legend><div class="choices"><label class="choice"><input type="radio" name="sizef" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizef" value="15x15" checked><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizef" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizef" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizef" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizef" value="30x35"><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-f" aria-live="polite"></p></fieldset>
-<fieldset id="back-box" hidden><legend>Tamaño del estampado detrás</legend><div class="choices"><label class="choice"><input type="radio" name="sizeb" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="15x15"><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="30x35" checked><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-b" aria-live="polite"></p></fieldset>
+<fieldset><legend>¿Dónde quieres el estampado?</legend><div class="choices"><label class="choice"><input type="radio" name="faces" value="1" checked><span>Solo delante</span></label><label class="choice"><input type="radio" name="faces" value="b"><span>Solo detrás</span></label><label class="choice"><input type="radio" name="faces" value="2"><span>Delante y detrás</span></label></div></fieldset>
+<fieldset id="front-box"><legend>Tamaño del estampado delante</legend><div class="choices"><label class="choice"><input type="radio" name="sizef" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizef" value="15x15" checked><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizef" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizef" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizef" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizef" value="30x35"><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-f" aria-live="polite"></p></fieldset>
+<fieldset id="back-box" hidden><legend id="back-legend">Tamaño del estampado detrás</legend><div class="choices"><label class="choice"><input type="radio" name="sizeb" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="15x15"><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="30x35" checked><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-b" aria-live="polite"></p></fieldset>
 <fieldset><legend>¿Nombre o dorsal distinto en cada prenda?</legend><div class="choices"><label class="choice"><input type="radio" name="names" value="0" checked><span>No, el mismo diseño</span></label><label class="choice"><input type="radio" name="names" value="1"><span>Sí (+0,50 € por prenda)</span></label></div></fieldset>
 <fieldset hidden><legend>Número de tintas</legend><div class="choices"><label class="choice"><input type="radio" name="colors" value="1"><span>1 tinta</span></label><label class="choice"><input type="radio" name="colors" value="2" checked><span>2 tintas</span></label><label class="choice"><input type="radio" name="colors" value="3"><span>3 o más</span></label></div></fieldset>
 <fieldset><legend>¿Cuántas unidades?</legend><div class="qty"><div class="qty-range"><input id="range" type="range" min="1" max="100" step="1" value="25" aria-label="Unidades, de 1 a 100"><div class="range-labels"><span>1</span><span>25</span><span>50</span><span>75</span><span>100</span></div></div><input id="quantity" type="number" min="1" max="1000" value="25" aria-label="Número exacto de unidades"></div><p class="smallprint">Cuantas más unidades, más baja el precio de cada una. Para más de 100, pídenos una propuesta a medida.</p></fieldset>
@@ -304,7 +304,7 @@ const CONFIG = {
   EMAIL: "info@lacamisanta.com"
 };
 /*PREUS_START*/
-const PREUS = {"extra_nom": 0.5, "mides": {"10x10": {"recarrec": -0.45181, "cara2": 2.10064}, "15x15": {"recarrec": 0.0, "cara2": 2.69365}, "20x20": {"recarrec": 0.63254, "cara2": 3.52386}, "22x22": {"recarrec": 0.93616, "cara2": 3.92236}, "25x30": {"recarrec": 1.89762, "cara2": 5.18428}, "30x35": {"recarrec": 2.98197, "cara2": 6.60749}}, "peces": {"samarreta": {"u1": 15.00238, "e": 0.104847}, "oversize": {"u1": 20.10238, "e": 0.070763}, "dessuadora": {"u1": 25.10238, "e": 0.059515}}};
+const PREUS = {"extra_nom": 0.5, "darrere_sol": 1.5, "mides": {"10x10": {"recarrec": -0.45181, "cara2": 2.10064}, "15x15": {"recarrec": 0.0, "cara2": 2.69365}, "20x20": {"recarrec": 0.63254, "cara2": 3.52386}, "22x22": {"recarrec": 0.93616, "cara2": 3.92236}, "25x30": {"recarrec": 1.89762, "cara2": 5.18428}, "30x35": {"recarrec": 2.98197, "cara2": 6.60749}}, "peces": {"samarreta": {"u1": 15.00238, "e": 0.104847}, "oversize": {"u1": 20.10238, "e": 0.070763}, "dessuadora": {"u1": 25.10238, "e": 0.059515}}};
 /*PREUS_END*/
 const NAME = { sam: "camisetas", ove: "camisetas oversize", des: "sudaderas" };
 const SIZEL = { "10x10": "10×10 cm", "15x15": "15×15 cm", "20x20": "20×20 cm", "22x22": "22×22 cm", "25x30": "25×30 cm", "30x35": "30×35 cm" };
@@ -318,8 +318,9 @@ const euros = n => new Intl.NumberFormat('es-ES', { style: 'currency', currency:
 const KEY = { sam: 'samarreta', ove: 'oversize', des: 'dessuadora' };
 function totalPrice(garment, qty, faces, sizeF, sizeB, names) {
   const d = PREUS.peces[KEY[garment]];
-  const unitBase = d.u1 * Math.pow(qty, -d.e) + PREUS.mides[sizeF].recarrec + (faces === '2' ? PREUS.mides[sizeB].cara2 : 0);
-  return Math.round(unitBase * qty) + (names === '1' ? PREUS.extra_nom * qty : 0);
+  const base = d.u1 * Math.pow(qty, -d.e);
+  const print = faces === 'b' ? PREUS.mides[sizeB].recarrec + PREUS.darrere_sol : PREUS.mides[sizeF].recarrec + (faces === '2' ? PREUS.mides[sizeB].cara2 : 0);
+  return Math.round((base + print) * qty) + (names === '1' ? PREUS.extra_nom * qty : 0);
 }
 
 /*COLORS_START*/
@@ -355,11 +356,11 @@ function update() {
   const raw = Number($('quantity').value);
   const qty = Math.max(1, Math.min(MAX_QTY, Math.round(Number.isFinite(raw) && raw > 0 ? raw : 25)));
   const custom = qty > MAX_RANGE;
-  $('back-box').hidden = faces !== '2';
+  $('back-box').hidden = faces === '1'; $('front-box').hidden = faces === 'b';
   const total = totalPrice(garment, qty, faces, sizeF, sizeB, names), unit = total / qty;
-  const place = faces === '2' ? 'dt' : 'd';
+  const place = faces === '2' ? 'dt' : faces === 'b' ? 'b' : 'd';
   const colorName = (COLORS[garment].find(c => c[0] === colorCode) || [0, ''])[1];
-  const description = qty + ' ' + NAME[garment] + ' (' + colorName + ') · delante ' + SIZEL[sizeF] + (faces === '2' ? ' y detrás ' + SIZEL[sizeB] : '') + (names === '1' ? ' · nombre o dorsal distinto en cada prenda' : '') + '.';
+  const description = qty + ' ' + NAME[garment] + ' (' + colorName + ') · ' + (faces === 'b' ? 'solo detrás ' + SIZEL[sizeB] : 'delante ' + SIZEL[sizeF] + (faces === '2' ? ' y detrás ' + SIZEL[sizeB] : '')) + (names === '1' ? ' · nombre o dorsal distinto en cada prenda' : '') + '.';
   quote = { qty, unit, total, description, custom, place };
   $('unit').textContent = custom ? 'A medida' : euros(unit);
   $('unit-label').textContent = custom ? '' : '/ unidad';
@@ -407,7 +408,7 @@ $('request-form').addEventListener('submit', async e => {
   const data = {
     'entry.986575546': $('name').value, 'entry.1758810225': $('group').value, 'entry.279697666': $('email').value,
     'entry.563479125': $('event-date').value, 'entry.32307538': NAME[val('garment')],
-    'entry.349288785': quote.place === 'dt' ? 'Delante y detrás' : 'Delante', 'entry.1764358006': val('colors'),
+    'entry.349288785': quote.place === 'dt' ? 'Delante y detrás' : quote.place === 'b' ? 'Detrás' : 'Delante', 'entry.1764358006': val('colors'),
     'entry.1314676917': quote.qty,
     'entry.1164978768': quote.custom ? 'A medida' : '~' + quote.unit + ' €/ud · ~' + quote.total + ' € total',
     'entry.1599220410': quote.description + ' ' + $('idea').value
