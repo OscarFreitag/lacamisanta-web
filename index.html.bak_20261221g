@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Camisanta · Camisetas para iglesias y comunidades cristianas</title>
+<meta name="description" content="Camisetas personalizadas para los campamentos, retiros y convivencias de vuestra iglesia. Precio claro desde el principio y diseño a medida por 45 €.">
+<meta name="theme-color" content="#f3efe6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Camisanta · Camisetas con algo que decir">
+<meta property="og:description" content="Camisetas personalizadas para los campamentos, retiros y convivencias de vuestra iglesia. Precio claro desde el principio y diseño a medida por 45 €.">
+<link rel="canonical" href="https://lacamisanta.com/">
+<meta property="og:url" content="https://lacamisanta.com/">
+<meta property="og:site_name" content="La Camisanta">
+<meta property="og:image" content="https://lacamisanta.com/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grupo de jóvenes con camisetas personalizadas de La Camisanta">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/hero.webp" as="image">
+<link rel="preload" href="/assets/barlow-700.woff" as="font" type="font/woff" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lacamisanta.com/#org", "name": "La Camisanta", "url": "https://lacamisanta.com/", "logo": "https://lacamisanta.com/assets/og.jpg", "email": "info@lacamisanta.com", "description": "Camisetas y sudaderas personalizadas para iglesias y comunidades cristianas: campamentos, retiros y convivencias.", "founder": {"@type": "Person", "name": "Oscar Freitag"}, "areaServed": "ES"}, {"@type": "WebSite", "@id": "https://lacamisanta.com/#web", "url": "https://lacamisanta.com/", "name": "La Camisanta", "inLanguage": "es", "publisher": {"@id": "https://lacamisanta.com/#org"}}]}</script>
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='%23d4361f'%3Es.%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Barlow;src:url('/assets/barlow-700.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url('/assets/dm-400.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:DM;src:url('/assets/dm-700.woff') format('woff');font-weight:700;font-display:swap}
+:root{--ink:#141414;--muted:#5b5852;--paper:#f3efe6;--white:#fffdf8;--tint:#e3ddcf;--line:#d9d3c5;--dark:#141414;--accent:#d4361f;--max:1240px;--display:Barlow,'Arial Narrow',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 DM,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+p{margin:0 0 16px}
+h1,h2,h3{margin:0;line-height:1.04}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:-.025em;text-transform:uppercase}
+h3{font-size:21px;letter-spacing:-.035em}
+button{cursor:pointer}
+.wrap{max-width:var(--max);margin:auto;padding:0 40px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--dark);color:var(--white);padding:10px 14px;z-index:10}
+.skip:focus{left:8px}
+.eyebrow{font-size:13px;letter-spacing:.02em;font-weight:700}
+
+/* Cabecera fija */
+.header{position:sticky;z-index:5;top:0;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:77px}
+.brand{font-size:25px;line-height:1;font-weight:700;letter-spacing:-.075em;white-space:nowrap}
+.brand span{color:var(--accent)}
+.navlinks{display:flex;align-items:center;gap:29px;font-size:14px;font-weight:700}
+.navlinks a:not(.btn):hover{color:var(--accent)}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);border:1px solid var(--dark);color:var(--white);font-size:14px;font-weight:700;padding:14px 22px;min-height:50px;border-radius:4px;line-height:1.2;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.secondary:hover{background:var(--tint);border-color:var(--ink)}
+.btn.light{background:var(--tint);color:var(--ink);border-color:var(--tint)}
+.btn.light:hover{background:var(--white);border-color:var(--white)}
+.btn.small{padding:10px 15px;min-height:44px}
+
+/* Inicio */
+.hero{padding:48px 0 42px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:38px;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:35px 0}
+.hero h1{font-size:clamp(72px,8.25vw,120px);line-height:.85;letter-spacing:-.035em;margin:19px 0 27px}
+.hero h1 span{display:block;color:var(--accent)}
+.hero p{font-size:17px;color:var(--muted);max-width:490px;line-height:1.65}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.hero-figure{position:relative;min-height:520px;overflow:hidden;border-radius:2px;background:var(--tint);isolation:isolate}
+.hero-figure img{position:absolute;inset:0}
+.photo-note{position:absolute;bottom:15px;left:15px;background:var(--paper);font-size:12px;padding:8px 11px;z-index:1}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);margin:29px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.benefit{padding:22px 24px;border-right:1px solid var(--line)}
+.benefit:first-child{padding-left:0}
+.benefit:last-child{border:0}
+.benefit strong{display:block;font-size:15px;line-height:1.25;margin:1px 0 4px}
+.benefit span{display:block;font-size:14px;color:var(--muted);line-height:1.45}
+
+/* Secciones */
+section{padding:86px 0}
+.section-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:end;margin-bottom:32px}
+.section-intro h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,6.1vw,76px)}
+.section-intro p{color:var(--muted);margin:0}
+.concepts{padding-top:68px}
+.concept-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}
+.concept{min-width:0}
+.concept-photo{aspect-ratio:4/3;overflow:hidden;background:var(--tint)}
+.concept-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.concept-photo img{transition:transform .35s}
+.concept:hover img{transform:scale(1.035)}
+.concept-info{padding:15px 0 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start}
+.concept-info p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.concept-info a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;white-space:nowrap;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.concept-info a:hover{color:var(--accent)}
+.concept-foot{margin:27px 0 0;font-size:13px;color:var(--muted)}
+
+/* Cómo trabajamos */
+.process{background:var(--tint);padding:70px 0}
+.process-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:start}
+.process h2{font-size:clamp(46px,6vw,72px);line-height:.95}
+.process p{color:var(--muted);font-size:16px;margin-top:17px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{border-top:2px solid var(--ink);padding-top:15px}
+.step span{font-size:13px;font-weight:700}
+.step h3{margin:10px 0;font-size:20px}
+.step p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
+
+/* Presupuesto */
+.quote{padding:80px 0 90px}
+.quote .section-intro{margin-bottom:26px}
+.quote-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;border:1px solid var(--line);background:var(--white);border-radius:8px;overflow:hidden}
+.controls{padding:30px 34px 34px}
+.controls fieldset{margin:0 0 24px;padding:0;border:0;min-width:0}
+.controls legend{padding:0;font-weight:700;font-size:14px;margin-bottom:9px}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice span{display:flex;align-items:center;min-height:44px;cursor:pointer;border:1px solid var(--muted);border-radius:3px;padding:10px 14px;font-size:14px;line-height:1.2}
+.choice input:checked+span{background:var(--dark);color:var(--white);border-color:var(--dark)}
+.choice input:focus-visible+span{outline:3px solid var(--accent);outline-offset:3px}
+.qty{display:flex;gap:16px;align-items:flex-start}
+.qty-range{flex:1;min-width:0}
+.qty input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--dark)}
+.qty input[type=number]{border:1px solid var(--muted);background:var(--white);border-radius:4px;padding:8px;width:78px;height:44px;text-align:center}
+.range-labels{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.smallprint{font-size:13px;color:var(--muted);margin:10px 0 0}
+.quote-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;border:0;background:none;border-radius:0;overflow:visible}
+.stage{position:sticky;top:84px}
+.stage-img{background:#e9e7e2;border-radius:18px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage-img img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.stage-color{margin-top:16px;text-align:center}.stage-color .dots{justify-content:center}.stage-color .cname{margin-bottom:12px}
+.stage-note{font-size:13px;color:var(--muted);margin:12px 4px 0;text-align:center}
+.side{display:flex;flex-direction:column;gap:18px;min-width:0}
+.controls{counter-reset:paso;padding:0}
+.controls legend{counter-increment:paso;font-size:15px;margin-bottom:10px}
+.controls legend::before{content:counter(paso) ". ";color:var(--muted)}
+.controls .choice span{border-radius:12px;border-color:var(--line);background:var(--white);min-height:46px}
+.controls .choice input:checked+span{background:#ecefe9;color:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.estimate{border-radius:18px}
+.cname{margin:0 0 10px;font-weight:700}.cname span{font-weight:400;color:var(--muted)}
+.dots{display:flex;flex-wrap:wrap;gap:9px}
+.dot{width:36px;height:36px;border-radius:50%;border:1px solid rgba(0,0,0,.3);box-shadow:inset 0 0 0 2px var(--white);cursor:pointer;padding:0}
+.dot[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
+.dot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.linkbtn{background:none;border:0;padding:10px 0 0;text-decoration:underline;cursor:pointer;font-size:14px}
+@media(max-width:860px){.quote-grid{grid-template-columns:1fr;gap:18px}.stage{position:static}.stage-img{aspect-ratio:1/1;max-width:420px;margin:0 auto}}
+.quote .section-intro{position:sticky;top:var(--hh,72px);z-index:4;background:var(--paper);display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0 0 22px;padding:12px 0;border-bottom:1px solid var(--line)}
+.quote .section-intro h2{font-size:clamp(26px,3.4vw,40px);line-height:1;margin:0}
+.quote .section-intro h2 br{display:none}
+.quote .section-intro p{font-size:14px;flex:1;min-width:220px}
+.stage{top:calc(var(--hh,72px) + var(--ih,64px) + 14px)}
+.stage-img{width:min(100%,calc(100vh - var(--hh,72px) - var(--ih,64px) - 250px));min-width:260px;margin:0 auto}
+@media(max-width:860px){.quote .section-intro p{display:none}.quote .section-intro{padding:8px 0;margin-bottom:14px}.quote .section-intro h2{font-size:26px}}
+.sizehint{margin:10px 0 0;color:var(--ink)}
+.estimate{background:var(--dark);color:var(--white);padding:30px 35px;display:flex;flex-direction:column;justify-content:center}
+.estimate .eyebrow{color:var(--tint)}
+.estimate-number{font-family:var(--display);font-weight:700;font-size:clamp(70px,7vw,105px);line-height:.95;letter-spacing:-.04em;margin:13px 0 4px}
+.estimate-number small{font:400 16px/1 DM,sans-serif;letter-spacing:0;color:var(--tint)}
+.estimate .total{font-size:19px;font-weight:700;border-bottom:1px solid rgba(255,253,248,.3);margin:15px 0 16px;padding-bottom:15px}
+.estimate p{color:var(--tint);font-size:14px;line-height:1.5;margin:0 0 16px}
+.estimate .btn{width:100%;margin-top:5px}
+.estimate .caption{font-size:12px;margin:12px 0 0}
+.details{margin-top:14px;border:1px solid var(--line);border-radius:5px;background:var(--white)}
+.details summary{cursor:pointer;padding:14px 20px;font-weight:700;font-size:14px;min-height:48px}
+.details form{padding:0 20px 20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.details label{font-size:14px;display:block;font-weight:700}
+.details input,.details textarea{display:block;margin-top:5px;background:var(--white);border:1px solid var(--muted);width:100%;min-height:44px;padding:10px 12px;border-radius:3px;font-weight:400}
+.details textarea{min-height:90px;resize:vertical}
+.details .full{grid-column:1/-1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.detail-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.detail-actions p{font-size:13px;flex:1;min-width:200px;color:var(--muted);margin:0}
+.form-msg{margin:12px 0 0;font-size:14px;font-weight:700}
+.form-msg.error{color:#b3261e}
+
+/* Quién soy */
+.about{border-top:1px solid var(--line);padding:64px 0}
+.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px;align-items:center}
+.about-photo{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--tint);max-width:420px}
+.about-photo img{object-position:50% 20%}
+.about h2{margin:10px 0 22px}
+.about-copy p{font-size:17px;color:var(--muted);max-width:620px}
+.about-copy strong{color:var(--ink)}
+.about-signature{font-weight:700;color:var(--ink)!important;margin-top:22px}
+.about-signature small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+
+/* Contacto y pie */
+.contact{background:var(--dark);color:var(--white);padding:64px 0 68px}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.contact h2{color:var(--paper);line-height:.95}
+.contact p{margin:17px 0 0;color:var(--tint);max-width:550px}
+.contact-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.contact-links .secondary{color:var(--white);border-color:var(--tint)}
+.contact-links .secondary:hover{background:rgba(255,253,248,.14);border-color:var(--tint)}
+.contact-links .phone{font-size:14px;flex-basis:100%;text-align:right;color:var(--tint);margin:0}
+.contact-links .phone a{text-decoration:underline}
+.footer{display:flex;justify-content:space-between;gap:18px;align-items:start;padding-top:22px;padding-bottom:25px;color:var(--muted);font-size:13px}
+.footer .brand{color:var(--ink);font-size:19px}
+.footer p{margin:8px 0 0}
+.footer-right{text-align:right}
+.footer-right a{text-decoration:underline}
+
+@media(max-width:1000px){
+.hero h1{font-size:clamp(65px,8.8vw,95px)}
+.hero-grid{gap:25px}
+.hero-figure{min-height:470px}
+.wrap{padding-left:28px;padding-right:28px}
+.navlinks{gap:20px}
+.benefit{padding:19px 14px}
+.section-intro{gap:25px}
+.process-grid{gap:30px}
+.steps{gap:15px}
+.controls,.estimate{padding:26px}
+.contact-links{justify-content:flex-start}
+.contact-links .phone{text-align:left}
+}
+@media(max-width:720px){
+.wrap{padding-left:20px;padding-right:20px}
+.nav{min-height:64px;gap:12px}
+.brand{font-size:22px}
+.navlinks{gap:10px}
+.navlinks>a:not(.btn){display:none}
+.navlinks .btn{padding:10px 12px;font-size:13px}
+.hero{padding:24px 0}
+.hero-grid{grid-template-columns:1fr;gap:18px}
+.hero-copy{padding:5px 0 10px}
+.hero h1{font-size:clamp(64px,14.4vw,108px);margin:14px 0 19px;line-height:.88}
+.hero p{font-size:16px;line-height:1.55}
+.hero-actions{margin-top:6px;gap:8px}
+.hero-actions .btn{padding:12px 14px;font-size:14px}
+.hero-figure{min-height:0;aspect-ratio:4/4.15}
+.benefits{grid-template-columns:1fr;margin-top:18px}
+.benefit,.benefit:first-child{padding:15px 0;border-right:0;border-bottom:1px solid var(--line)}
+.benefit:last-child{border:0}
+section,.concepts,.quote,.about,.contact{padding-top:48px;padding-bottom:48px}
+.section-intro{grid-template-columns:1fr;gap:12px;margin-bottom:22px}
+.section-intro h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,11vw,65px);line-height:.93}
+.concept-grid{grid-template-columns:1fr;gap:30px}
+.concept-photo{aspect-ratio:4/4.25}
+.concept-info{padding-top:11px}
+.process-grid,.contact-grid,.about-grid{grid-template-columns:1fr;gap:24px}
+.process h2{font-size:clamp(44px,11vw,65px)}
+.steps{grid-template-columns:1fr;gap:18px}
+.step h3{margin:7px 0}
+.process p{margin-bottom:0}
+.quote-grid{grid-template-columns:1fr}
+.controls,.estimate{padding:23px 20px}
+.estimate-number{font-size:78px}
+.controls fieldset{margin-bottom:21px}
+.choices{gap:6px}
+.choice span{padding:10px 11px;font-size:14px}
+.form-grid{grid-template-columns:1fr}
+.contact-links{justify-content:flex-start}
+.footer{flex-direction:column;gap:13px}
+.footer-right{text-align:left}
+.about-photo{max-width:320px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#proyectos">Saltar al contenido</a>
+<header class="header"><div class="wrap nav"><a href="#inicio" class="brand" aria-label="La Camisanta, inicio">La Cami<span>santa.</span></a><nav class="navlinks" aria-label="Navegación principal"><a href="#proyectos">Diseños</a><a href="#como">Cómo funciona</a><a href="#nosotros">Quién soy</a><a class="btn small" href="#presupuesto">Pide presupuesto</a></nav></div></header>
+<main id="inicio">
+<div class="hero"><div class="wrap"><div class="hero-grid">
+<div class="hero-copy"><div class="eyebrow">Para iglesias y comunidades cristianas</div><h1>Camisetas<br>con algo<br><span>que decir.</span></h1><p>Diseñamos la camiseta de vuestro campamento, retiro o convivencia a partir de vuestro lema. Buena calidad y un precio que respeta el presupuesto del ministerio.</p><div class="hero-actions"><a class="btn" href="#presupuesto">Calcula tu presupuesto</a><a class="btn secondary" href="#proyectos">Descubre los diseños</a></div></div>
+<div class="hero-figure"><img src="/assets/hero.webp" width="768" height="512" alt="Grupo de jóvenes con camisetas personalizadas en un bosque de pinos"><span class="photo-note">Concepto visual, no fotografía real</span></div>
+</div><div class="benefits"><div class="benefit"><strong>Diseño a medida: 45 €</strong><span>Si ya tenéis el vuestro, lo imprimimos sin coste adicional.</span></div><div class="benefit"><strong>Precio claro desde el principio</strong><span>Cuantas más unidades, menos pagáis por cada una.</span></div><div class="benefit"><strong>Fecha de entrega pactada</strong><span>La cerramos antes de producir.</span></div></div></div></div>
+<section class="concepts" id="proyectos"><div class="wrap"><div class="section-intro"><h2>Ideas<br>de partida.</h2><p>Son ejemplos de estilo, no pedidos realizados. Sirven para ver por dónde podemos ir; el vuestro lo creamos a partir de vuestro lema o versículo.</p></div><div class="concept-grid">
+<article class="concept"><div class="concept-photo"><img loading="lazy" src="img/diseno3.jpg" width="1100" height="825" alt="Dos jóvenes de espaldas con camisetas blancas y el lema «Soy de los que van a contracorriente» en azul" style="object-position:50% 55%"></div><div class="concept-info"><div><h3>Contracorriente</h3><p>Jóvenes · Una sola tinta</p></div><a href="#presupuesto" data-idea="Contracorriente">Quiero algo así</a></div></article>
+<article class="concept"><div class="concept-photo"><img loading="lazy" src="img/diseno2.jpg" width="1100" height="559" alt="Niñas de espaldas con camisetas blancas y el lema «Estoy a esto de ponerme a orar por ti» en rojo" style="object-position:50% 50%"></div><div class="concept-info"><div><h3>Estoy a esto</h3><p>Campamento · Lema con humor</p></div><a href="#presupuesto" data-idea="Estoy a esto">Quiero algo así</a></div></article>
+<article class="concept"><div class="concept-photo"><img loading="lazy" src="img/diseno4.jpg" width="1100" height="733" alt="Dos chicas de espaldas con camisetas blancas y el diseño God is good Club en rojo" style="object-position:50% 40%"></div><div class="concept-info"><div><h3>God is good Club</h3><p>Jóvenes · Tipografía y versículo</p></div><a href="#presupuesto" data-idea="God is good Club">Quiero algo así</a></div></article>
+<article class="concept"><div class="concept-photo"><img loading="lazy" src="img/diseno1.jpg" width="825" height="1100" alt="Camiseta color arena con una frase manuscrita en verde" style="object-position:50% 45%"></div><div class="concept-info"><div><h3>El amor es un estilo de vida</h3><p>Retiro · Trazo a mano</p></div><a href="#presupuesto" data-idea="El amor es un estilo de vida">Quiero algo así</a></div></article>
+</div><p class="concept-foot">Ejemplos de diseño. Todavía no hay fotografías de pedidos realizados.</p></div></section>
+<section class="process" id="como"><div class="wrap process-grid"><div><h2>Cómo<br>trabajamos.</h2><p>De la idea a la entrega, hablando siempre con la misma persona.</p></div><div class="steps"><div class="step"><span>Paso 1</span><h3>Contadnos la idea.</h3><p>Una fecha, un grupo y un mensaje. Aunque todavía no tengáis diseño.</p></div><div class="step"><span>Paso 2</span><h3>Diseño a medida.</h3><p>Os enviamos un diseño y lo ajustamos hasta que os encaje. Cuesta 45 €; si traéis el vuestro en PNG, lo imprimimos sin coste adicional.</p></div><div class="step"><span>Paso 3</span><h3>Lo producimos.</h3><p>Cerramos presupuesto, tallas y fecha de entrega antes de producir.</p></div></div></div></section>
+<section id="presupuesto" class="quote"><div class="wrap"><div class="section-intro"><h2>¿Cuánto costaría?</h2><p>Una estimación orientativa, sin dejar datos. Si os encaja, hablamos y os doy el precio definitivo.</p></div><div class="quote-grid"><div class="stage"><div class="stage-img"><img id="gimg" src="img/prendas/TSRA190_WH.jpg" alt="Camiseta" width="560" height="700"></div><div class="stage-color"><p class="cname" id="cname"></p><div class="dots" id="dots" role="group" aria-label="Colores disponibles"></div><button type="button" class="linkbtn" id="more" hidden></button></div><p class="stage-note">Foto de la prenda lisa. Tu diseño te lo enseño en un boceto antes de imprimir.</p></div><div class="side"><div class="controls" id="config">
+<fieldset><legend>Tipo de prenda</legend><div class="choices"><label class="choice"><input type="radio" name="garment" value="sam" checked><span>Camiseta</span></label><label class="choice"><input type="radio" name="garment" value="ove"><span>Oversize</span></label><label class="choice"><input type="radio" name="garment" value="des"><span>Sudadera</span></label></div></fieldset>
+
+<fieldset><legend>¿Dónde quieres el estampado?</legend><div class="choices"><label class="choice"><input type="radio" name="faces" value="1" checked><span>Solo delante</span></label><label class="choice"><input type="radio" name="faces" value="b"><span>Solo detrás</span></label><label class="choice"><input type="radio" name="faces" value="2"><span>Delante y detrás</span></label></div></fieldset>
+<fieldset id="front-box"><legend>Tamaño del estampado delante</legend><div class="choices"><label class="choice"><input type="radio" name="sizef" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizef" value="15x15" checked><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizef" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizef" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizef" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizef" value="30x35"><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-f" aria-live="polite"></p></fieldset>
+<fieldset id="back-box" hidden><legend id="back-legend">Tamaño del estampado detrás</legend><div class="choices"><label class="choice"><input type="radio" name="sizeb" value="10x10"><span>10 × 10 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="15x15"><span>15 × 15 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="20x20"><span>20 × 20 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="22x22"><span>22 × 22 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="25x30"><span>25 × 30 cm</span></label><label class="choice"><input type="radio" name="sizeb" value="30x35" checked><span>30 × 35 cm</span></label></div><p class="smallprint sizehint" id="hint-b" aria-live="polite"></p></fieldset>
+<fieldset><legend>¿Nombre o dorsal distinto en cada prenda?</legend><div class="choices"><label class="choice"><input type="radio" name="names" value="0" checked><span>No, el mismo diseño</span></label><label class="choice"><input type="radio" name="names" value="1"><span>Sí (+0,50 € por prenda)</span></label></div></fieldset>
+<fieldset hidden><legend>Número de tintas</legend><div class="choices"><label class="choice"><input type="radio" name="colors" value="1"><span>1 tinta</span></label><label class="choice"><input type="radio" name="colors" value="2" checked><span>2 tintas</span></label><label class="choice"><input type="radio" name="colors" value="3"><span>3 o más</span></label></div></fieldset>
+<fieldset><legend>¿Cuántas unidades?</legend><div class="qty"><div class="qty-range"><input id="range" type="range" min="1" max="100" step="1" value="25" aria-label="Unidades, de 1 a 100"><div class="range-labels"><span>1</span><span>25</span><span>50</span><span>75</span><span>100</span></div></div><input id="quantity" type="number" min="1" max="1000" value="25" aria-label="Número exacto de unidades"></div><p class="smallprint">Cuantas más unidades, más baja el precio de cada una. Para más de 100, pídenos una propuesta a medida.</p></fieldset>
+</div><aside class="estimate" aria-live="polite"><div class="eyebrow">Estimación orientativa</div><div class="estimate-number"><span id="unit">0,00 €</span> <small id="unit-label">/ unidad</small></div><div class="total" id="total"></div><p id="quote-summary"></p><a id="quote-wa" class="btn light" href="https://wa.me/34654228559" target="_blank" rel="noopener">Pedir propuesta por WhatsApp</a><p class="caption">Precio orientativo con IVA incluido, sin diseño (45 €, o sin coste si traéis el vuestro). Recogida en mano o envío aparte, a cargo del cliente. El importe final se confirma antes de hacer el pedido.</p></aside></div></div>
+<details class="details" id="detail-box"><summary>Prefiero dejar mis datos y que me escribáis</summary><form id="request-form" novalidate><div class="form-grid"><label for="name">Nombre<input id="name" autocomplete="name" required></label><label for="group">Iglesia o grupo<input id="group" autocomplete="organization"></label><label for="email">Correo electrónico<input id="email" type="email" autocomplete="email" required></label><label for="event-date">Fecha del evento<input id="event-date" type="date"></label><label class="full" for="idea">¿Qué idea tenéis en mente?<textarea id="idea" placeholder="Un lema, un versículo, colores… o nada todavía, y lo pensamos juntos."></textarea></label></div><input class="hp" id="web" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="detail-actions"><button type="submit" class="btn">Enviar la solicitud</button><p>Os respondo en un día o dos con una propuesta cerrada.</p></div><p class="form-msg" id="form-msg" role="status"></p></form></details>
+</div></section>
+<section class="about" id="nosotros"><div class="wrap about-grid"><figure class="about-photo"><img loading="lazy" src="/assets/sobre-mi.jpg" width="720" height="896" alt="Oscar Freitag, fundador de La Camisanta"></figure><div class="about-copy"><div class="eyebrow">Quién está detrás</div><h2>Hola, soy Oscar.</h2><p><strong>Soy arquitecto y vivo en Terrassa.</strong> Formo parte de la vida de iglesia desde hace años y sé que, cuando se prepara un campamento o un retiro, la camiseta suele quedarse para el final.</p><p>De eso me encargo yo: el diseño, la calidad de las prendas y el presupuesto, con trato directo desde la primera idea.</p><p class="about-signature">Oscar Freitag<small>La Camisanta</small></p></div></div></section>
+<section class="contact" id="contacto"><div class="wrap contact-grid"><div><h2>Contadme<br>qué preparáis.</h2><p>Una fecha, un grupo y una idea bastan para empezar. El diseño a medida cuesta 45 €, y si traéis el vuestro no hay coste adicional.</p></div><div class="contact-links"><a class="btn light" href="https://wa.me/34654228559?text=Hola%20Oscar%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20unas%20camisetas." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn secondary" href="mailto:info@lacamisanta.com">Enviar un correo</a><p class="phone">info@lacamisanta.com · <a href="tel:+34654228559">654 228 559</a></p></div></div></section>
+</main>
+<footer class="wrap footer"><div><a class="brand" href="#inicio">La Cami<span>santa.</span></a><p>Terrassa, Barcelona · lacamisanta.com</p></div><div class="footer-right">Los datos del formulario solo se usan para responderte. No los compartimos con nadie.<br><a href="mailto:info@lacamisanta.com">info@lacamisanta.com</a></div></footer>
+
+<script>
+(() => {
+/* Configuración. */
+const CONFIG = {
+  FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLScQ-qS_NBD1zVtz6algzuWwwY9zOtu8YoVK7-m3JlKnBksRYA/formResponse",
+  WHATSAPP: "34654228559",
+  EMAIL: "info@lacamisanta.com"
+};
+/*PREUS_START*/
+const PREUS = {"extra_nom": 0.5, "darrere_sol": 1.5, "mides": {"10x10": {"recarrec": -0.45181, "cara2": 2.10064}, "15x15": {"recarrec": 0.0, "cara2": 2.69365}, "20x20": {"recarrec": 0.63254, "cara2": 3.52386}, "22x22": {"recarrec": 0.93616, "cara2": 3.92236}, "25x30": {"recarrec": 1.89762, "cara2": 5.18428}, "30x35": {"recarrec": 2.98197, "cara2": 6.60749}}, "peces": {"samarreta": {"u1": 15.00238, "e": 0.104847}, "oversize": {"u1": 20.10238, "e": 0.070763}, "dessuadora": {"u1": 25.10238, "e": 0.059515}}};
+/*PREUS_END*/
+const NAME = { sam: "camisetas", ove: "camisetas oversize", des: "sudaderas" };
+const SIZEL = { "10x10": "10×10 cm", "15x15": "15×15 cm", "20x20": "20×20 cm", "22x22": "22×22 cm", "25x30": "25×30 cm", "30x35": "30×35 cm" };
+const MAX_RANGE = 100, MAX_QTY = 1000;
+
+const $ = id => document.getElementById(id);
+const val = n => document.querySelector('input[name="' + n + '"]:checked').value;
+const euros = n => new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(n);
+
+/* Preu per mida (IVA inclòs): total = arrodoniment a l'euro de (U1·q^-e + recàrrec davant + 2a cara)·q; + 0,50 €/ud si nom diferent. Dades de preus.json via preus.py. */
+const KEY = { sam: 'samarreta', ove: 'oversize', des: 'dessuadora' };
+function totalPrice(garment, qty, faces, sizeF, sizeB, names) {
+  const d = PREUS.peces[KEY[garment]];
+  const base = d.u1 * Math.pow(qty, -d.e);
+  const print = faces === 'b' ? PREUS.mides[sizeB].recarrec + PREUS.darrere_sol : PREUS.mides[sizeF].recarrec + (faces === '2' ? PREUS.mides[sizeB].cara2 : 0);
+  return Math.round((base + print) * qty) + (names === '1' ? PREUS.extra_nom * qty : 0);
+}
+
+/*COLORS_START*/
+const COLORS = {"sam": [["WH", "White", "#ffffff"], ["BK", "Black", "#2e2b26"], ["NY", "Navy", "#002a3a"], ["RB", "Royal Blue", "#0055b8"], ["RD", "Red", "#cd0e2d"], ["GM", "Grey Melange", "#615e57"], ["SK", "Sky Blue", "#96d4e9"], ["KG", "Kelly Green", "#008556"], ["OR", "Orange", "#ff671c"], ["PK", "Pink", "#f7dadf"], ["AG", "Amazonia Green", "#747a4c"], ["AQ", "Aqua", "#0183c1"], ["AR", "Army", "#ab9667"], ["AZ", "Azzure", "#6fa6dc"], ["BC", "Brick", "#e65401"], ["BG", "Bottle Green", "#14572c"], ["BR", "Brown", "#845d32"], ["BU", "Burgundy", "#6b1834"], ["CH", "Chocolate", "#493729"], ["CR", "Canary Red", "#ca4642"], ["DN", "Denim", "#323f48"], ["FG", "Forest Green", "#4f4a34"], ["FU", "Fucsia", "#bb378b"], ["GF", "Graphite", "#545454"], ["IB", "Ice Blue", "#cedfd7"], ["KH", "Khaki", "#4f4a34"], ["LM", "Lime", "#77bc21"], ["LS", "Lime Stone", "#dfdbab"], ["LV", "Lavender", "#bda4ce"], ["LY", "Light Yellow", "#f0e87d"], ["PG", "Pale Green", "#bdcf9b"], ["PH", "Peach", "#ffa401"], ["PT", "Pistachio", "#eaeb6c"], ["PU", "Purple", "#351f68"], ["RP", "Raspberry", "#b00062"], ["SA", "Sand", "#e1b77d"], ["SY", "Gold", "#ffd600"], ["TG", "Tangerine", "#ff9422"], ["TU", "Turquoise", "#00a6b6"], ["WR", "Warm Red", "#e7374c"], ["ZC", "Zinc", "#65665e"], ["AL", "Azalea", "#fa7fb5"], ["CA", "Cardinal", "#572a31"], ["MU", "Mustard", "#ffb71c"], ["MG", "Mint Green", "#96e1c0"], ["SB", "Steel Blue", "#4f738b"], ["SL", "Silver", "#cbcbcb"], ["AQM", "Aquamarine", "#4abdc4"], ["BT", "Butter Cream", "#fbf1e8"], ["PV", "Pink Vintage", "#eea594"], ["TP", "Tropical Green", "#009578"], ["MO", "Moss Green", "#a0bebe"], ["PB", "Petrol Blue", "#4b9ca0"], ["OC", "Ocher", "#9d8a2e"], ["TE", "Teal", "#859594"], ["AN", "Ancient Pink", "#ca7676"], ["IV", "Ivory", "#eee7d4"], ["YW", "Yellow", "#f7d710"], ["AS", "Ash Melange", "#c0bdb6"]], "ove": [["WH", "White", "#ffffff"], ["BK", "Black", "#2e2b26"], ["NY", "Navy", "#002a3a"], ["GF", "Graphite", "#545454"], ["SK", "Sky Blue", "#96d4e9"], ["SL", "Silver", "#cbcbcb"], ["TE", "Teal", "#859594"], ["CH", "Chocolate", "#493729"], ["BT", "Butter Cream", "#fbf1e8"], ["MM", "Mocha Mousse", "#ad7f67"], ["ML", "Mauve Light", "#ffdedc"], ["FD", "Future Dark", "#693d5e"]], "des": [["WH", "White", "#ffffff"], ["BK", "Black", "#2e2b26"], ["NY", "Navy", "#002a3a"], ["RB", "Royal Blue", "#0055b8"], ["RD", "Red", "#cd0e2d"], ["GM", "Grey Melange", "#615e57"], ["KG", "Kelly Green", "#008556"], ["OR", "Orange", "#ff671c"], ["PK", "Pink", "#f7dadf"], ["SK", "Sky Blue", "#96d4e9"], ["BG", "Bottle Green", "#14572c"], ["GF", "Graphite", "#545454"], ["SY", "Gold", "#ffd600"], ["CA", "Cardinal", "#572a31"], ["MG", "Mint Green", "#96e1c0"], ["AY", "Ash Grey", "#abaaa5"], ["SL", "Silver", "#cbcbcb"], ["BT", "Butter Cream", "#fbf1e8"], ["PV", "Pink Vintage", "#eea594"], ["MO", "Moss Green", "#a0bebe"], ["PB", "Petrol Blue", "#4b9ca0"]]};
+/*COLORS_END*/
+const REFIMG = {sam:'TSRA190', ove:'TSUAOVER', des:'JTSWCR'};
+let colorCode = 'WH', showAll = false;
+function renderColors() {
+  const g = val('garment'), L = COLORS[g];
+  if (!L.find(c => c[0] === colorCode)) colorCode = 'WH';
+  const cur = L.find(c => c[0] === colorCode), idx = L.indexOf(cur);
+  const list = showAll ? L : L.filter((c, i) => i < 10 || c[0] === colorCode);
+  $('dots').innerHTML = list.map(c => '<button type="button" class="dot" data-c="' + c[0] + '" style="background:' + c[2] + '" title="' + c[1] + '" aria-label="' + c[1] + '" aria-pressed="' + (c[0] === colorCode) + '"></button>').join('');
+  $('cname').innerHTML = cur[1] + ' <span>· ' + L.length + ' colores disponibles</span>';
+  $('gimg').src = 'img/prendas/' + REFIMG[g] + '_' + colorCode + '.jpg';
+  $('gimg').alt = NAME[g] + ' ' + cur[1];
+  $('more').hidden = L.length <= 10;
+  $('more').textContent = showAll ? 'Ver menos colores' : 'Ver todos los colores (' + L.length + ')';
+}
+$('dots').addEventListener('click', e => { const b = e.target.closest('.dot'); if (!b) return; colorCode = b.dataset.c; renderColors(); update(); });
+$('more').addEventListener('click', () => { showAll = !showAll; renderColors(); });
+document.querySelectorAll('input[name=garment]').forEach(r => r.addEventListener('change', () => { renderColors(); update(); }));
+
+const HINT = { "10x10": "Un logo pequeño, discreto.", "15x15": "Un estampado de pecho, el tamaño más habitual.", "20x20": "Un estampado mediano, bien visible.", "22x22": "Casi todo el pecho: el máximo que se aplica en una sola pieza.", "25x30": "Diseño grande: se aplica en varias piezas.", "30x35": "Diseño grande, de lado a lado: se aplica en varias piezas." };
+function renderHints() {
+  ['f', 'b'].forEach(s => { const r = document.querySelector('input[name=size' + s + ']:checked'); $('hint-' + s).textContent = r ? HINT[r.value] : ''; });
+}
+document.querySelectorAll('input[name=sizef],input[name=sizeb]').forEach(r => r.addEventListener('change', renderHints));
+renderHints();
+let quote = {};
+function update() {
+  const garment = val('garment'), faces = val('faces'), sizeF = val('sizef'), sizeB = val('sizeb'), names = val('names');
+  const raw = Number($('quantity').value);
+  const qty = Math.max(1, Math.min(MAX_QTY, Math.round(Number.isFinite(raw) && raw > 0 ? raw : 25)));
+  const custom = qty > MAX_RANGE;
+  $('back-box').hidden = faces === '1'; $('front-box').hidden = faces === 'b';
+  const total = totalPrice(garment, qty, faces, sizeF, sizeB, names), unit = total / qty;
+  const place = faces === '2' ? 'dt' : faces === 'b' ? 'b' : 'd';
+  const colorName = (COLORS[garment].find(c => c[0] === colorCode) || [0, ''])[1];
+  const description = qty + ' ' + NAME[garment] + ' (' + colorName + ') · ' + (faces === 'b' ? 'solo detrás ' + SIZEL[sizeB] : 'delante ' + SIZEL[sizeF] + (faces === '2' ? ' y detrás ' + SIZEL[sizeB] : '')) + (names === '1' ? ' · nombre o dorsal distinto en cada prenda' : '') + '.';
+  quote = { qty, unit, total, description, custom, place };
+  $('unit').textContent = custom ? 'A medida' : euros(unit);
+  $('unit-label').textContent = custom ? '' : '/ unidad';
+  $('total').textContent = custom ? 'Pídenos precio para vuestro grupo' : 'Unos ' + euros(quote.total) + ' en total';
+  $('quote-summary').textContent = description;
+  $('quote-wa').href = 'https://wa.me/' + CONFIG.WHATSAPP + '?text=' + encodeURIComponent(message());
+}
+
+function message() {
+  return 'Hola Oscar, me gustaría solicitar una propuesta para nuestro grupo.\n\n' + quote.description +
+    (quote.custom ? '' : '\nEstimación orientativa: ' + euros(quote.total)) +
+    (window.chosenIdea ? '\nNos gusta el concepto: ' + window.chosenIdea : '') +
+    '\n¿Podríamos preparar un presupuesto definitivo?';
+}
+
+$('config').addEventListener('change', update);
+$('range').addEventListener('input', () => { $('quantity').value = $('range').value; update(); });
+$('quantity').addEventListener('input', () => {
+  $('range').value = Math.min(MAX_RANGE, Math.max(1, Number($('quantity').value) || 1));
+  update();
+});
+$('quantity').addEventListener('blur', () => { $('quantity').value = quote.qty; update(); });
+
+document.querySelectorAll('[data-idea]').forEach(a => a.addEventListener('click', () => {
+  window.chosenIdea = a.dataset.idea;
+  $('idea').value = 'Nos gusta el concepto ' + a.dataset.idea + '.';
+  update();
+}));
+
+function setMessage(text, isError) {
+  const el = $('form-msg');
+  el.textContent = text;
+  el.classList.toggle('error', !!isError);
+}
+
+$('request-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  setMessage('');
+  if ($('web').value) return;   /* campo trampa: solo lo rellenan los robots */
+  if (!$('name').value.trim() || !/^\S+@\S+\.\S+$/.test($('email').value)) {
+    setMessage('Falta tu nombre y un correo válido para poder responderte.', true);
+    return;
+  }
+  update();
+  const data = {
+    'entry.986575546': $('name').value, 'entry.1758810225': $('group').value, 'entry.279697666': $('email').value,
+    'entry.563479125': $('event-date').value, 'entry.32307538': NAME[val('garment')],
+    'entry.349288785': quote.place === 'dt' ? 'Delante y detrás' : quote.place === 'b' ? 'Detrás' : 'Delante', 'entry.1764358006': val('colors'),
+    'entry.1314676917': quote.qty,
+    'entry.1164978768': quote.custom ? 'A medida' : '~' + quote.unit + ' €/ud · ~' + quote.total + ' € total',
+    'entry.1599220410': quote.description + ' ' + $('idea').value
+  };
+  try {
+    await fetch(CONFIG.FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) });
+    setMessage('Recibido. Te escribo en un día o dos con una propuesta.');
+    $('request-form').reset();
+    update();
+  } catch (_) {
+    const body = 'Nombre: ' + $('name').value + '\nIglesia o grupo: ' + $('group').value + '\nCorreo: ' + $('email').value +
+      '\nFecha: ' + $('event-date').value + '\n' + quote.description + '\nIdea: ' + $('idea').value;
+    window.location.href = 'mailto:' + CONFIG.EMAIL + '?subject=' + encodeURIComponent('Solicitud de presupuesto · La Camisanta') + '&body=' + encodeURIComponent(body);
+  }
+});
+
+function setSticky() { const hd = document.querySelector('.header'), it = document.querySelector('.quote .section-intro'); document.documentElement.style.setProperty('--hh', hd.offsetHeight + 'px'); document.documentElement.style.setProperty('--ih', it.offsetHeight + 'px'); }
+window.addEventListener('resize', setSticky); setSticky();
+renderColors();
+update();
+})();
+
+</script>
+</body>
+</html>

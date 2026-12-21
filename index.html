@@ -82,7 +82,7 @@ button{cursor:pointer}
 /* Secciones */
 section{padding:86px 0}
 .section-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:end;margin-bottom:32px}
-.section-intro h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,6.1vw,76px)}
+.section-intro h2,.process h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,6.1vw,76px)}
 .section-intro p{color:var(--muted);margin:0}
 .concepts{padding-top:68px}
 .concept-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}
@@ -100,12 +100,11 @@ section{padding:86px 0}
 /* Cómo trabajamos */
 .process{background:var(--tint);padding:70px 0}
 .process-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:start}
-.process h2{font-size:clamp(46px,6vw,72px);line-height:.95}
 .process p{color:var(--muted);font-size:16px;margin-top:17px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .step{border-top:2px solid var(--ink);padding-top:15px}
 .step span{font-size:13px;font-weight:700}
-.step h3{margin:10px 0;font-size:20px}
+.step h3{margin:10px 0}
 .step p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
 
 /* Presupuesto */
@@ -147,11 +146,11 @@ section{padding:86px 0}
 .dot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .linkbtn{background:none;border:0;padding:10px 0 0;text-decoration:underline;cursor:pointer;font-size:14px}
 @media(max-width:860px){.quote-grid{grid-template-columns:1fr;gap:18px}.stage{position:static}.stage-img{aspect-ratio:1/1;max-width:420px;margin:0 auto}}
-.quote .section-intro{position:sticky;top:var(--hh,72px);z-index:4;background:var(--paper);display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0 0 22px;padding:12px 0;border-bottom:1px solid var(--line)}
+.quote .section-intro{position:sticky;top:calc(var(--hh,72px) - 2px);z-index:4;background:var(--paper);display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0 0 22px;padding:14px 0 12px;border-bottom:1px solid var(--line)}
 .quote .section-intro h2{font-size:clamp(26px,3.4vw,40px);line-height:1;margin:0}
 .quote .section-intro h2 br{display:none}
 .quote .section-intro p{font-size:14px;flex:1;min-width:220px}
-.stage{top:calc(var(--hh,72px) + var(--ih,64px) + 14px)}
+.stage{top:calc(var(--hh,72px) + var(--ih,64px) + 12px)}
 .stage-img{width:min(100%,calc(100vh - var(--hh,72px) - var(--ih,64px) - 250px));min-width:260px;margin:0 auto}
 @media(max-width:860px){.quote .section-intro p{display:none}.quote .section-intro{padding:8px 0;margin-bottom:14px}.quote .section-intro h2{font-size:26px}}
 .sizehint{margin:10px 0 0;color:var(--ink)}
@@ -238,12 +237,11 @@ section{padding:86px 0}
 .benefit:last-child{border:0}
 section,.concepts,.quote,.about,.contact{padding-top:48px;padding-bottom:48px}
 .section-intro{grid-template-columns:1fr;gap:12px;margin-bottom:22px}
-.section-intro h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,11vw,65px);line-height:.93}
+.section-intro h2,.process h2,.about h2,.quote h2,.contact h2{font-size:clamp(44px,11vw,65px);line-height:.93}
 .concept-grid{grid-template-columns:1fr;gap:30px}
 .concept-photo{aspect-ratio:4/4.25}
 .concept-info{padding-top:11px}
 .process-grid,.contact-grid,.about-grid{grid-template-columns:1fr;gap:24px}
-.process h2{font-size:clamp(44px,11vw,65px)}
 .steps{grid-template-columns:1fr;gap:18px}
 .step h3{margin:7px 0}
 .process p{margin-bottom:0}
@@ -304,7 +302,7 @@ const CONFIG = {
   EMAIL: "info@lacamisanta.com"
 };
 /*PREUS_START*/
-const PREUS = {"extra_nom": 0.5, "darrere_sol": 1.5, "mides": {"10x10": {"recarrec": -0.45181, "cara2": 2.10064}, "15x15": {"recarrec": 0.0, "cara2": 2.69365}, "20x20": {"recarrec": 0.63254, "cara2": 3.52386}, "22x22": {"recarrec": 0.93616, "cara2": 3.92236}, "25x30": {"recarrec": 1.89762, "cara2": 5.18428}, "30x35": {"recarrec": 2.98197, "cara2": 6.60749}}, "peces": {"samarreta": {"u1": 15.00238, "e": 0.104847}, "oversize": {"u1": 20.10238, "e": 0.070763}, "dessuadora": {"u1": 25.10238, "e": 0.059515}}};
+const PREUS = {"extra_nom": 0.5, "darrere_sol": 0.5, "mides": {"10x10": {"recarrec": -0.45181, "cara2": 2.10064}, "15x15": {"recarrec": 0.0, "cara2": 2.69365}, "20x20": {"recarrec": 0.63254, "cara2": 3.52386}, "22x22": {"recarrec": 0.93616, "cara2": 3.92236}, "25x30": {"recarrec": 1.89762, "cara2": 5.18428}, "30x35": {"recarrec": 2.98197, "cara2": 6.60749}}, "peces": {"samarreta": {"u1": 15.00238, "e": 0.104847}, "oversize": {"u1": 20.10238, "e": 0.070763}, "dessuadora": {"u1": 25.10238, "e": 0.059515}}};
 /*PREUS_END*/
 const NAME = { sam: "camisetas", ove: "camisetas oversize", des: "sudaderas" };
 const SIZEL = { "10x10": "10×10 cm", "15x15": "15×15 cm", "20x20": "20×20 cm", "22x22": "22×22 cm", "25x30": "25×30 cm", "30x35": "30×35 cm" };
@@ -344,9 +342,10 @@ $('dots').addEventListener('click', e => { const b = e.target.closest('.dot'); i
 $('more').addEventListener('click', () => { showAll = !showAll; renderColors(); });
 document.querySelectorAll('input[name=garment]').forEach(r => r.addEventListener('change', () => { renderColors(); update(); }));
 
+const HINT_B = { "10x10": "Un detalle pequeño, por ejemplo bajo la nuca.", "15x15": "Un estampado discreto en la parte alta de la espalda.", "20x20": "Un estampado mediano, bien visible en la espalda.", "22x22": "Gran parte de la espalda: el máximo que se aplica en una sola pieza.", "25x30": "Espalda grande: se aplica en varias piezas.", "30x35": "Espalda completa, de lado a lado: se aplica en varias piezas." };
 const HINT = { "10x10": "Un logo pequeño, discreto.", "15x15": "Un estampado de pecho, el tamaño más habitual.", "20x20": "Un estampado mediano, bien visible.", "22x22": "Casi todo el pecho: el máximo que se aplica en una sola pieza.", "25x30": "Diseño grande: se aplica en varias piezas.", "30x35": "Diseño grande, de lado a lado: se aplica en varias piezas." };
 function renderHints() {
-  ['f', 'b'].forEach(s => { const r = document.querySelector('input[name=size' + s + ']:checked'); $('hint-' + s).textContent = r ? HINT[r.value] : ''; });
+  ['f', 'b'].forEach(s => { const r = document.querySelector('input[name=size' + s + ']:checked'); $('hint-' + s).textContent = r ? (s === 'b' ? HINT_B : HINT)[r.value] : ''; });
 }
 document.querySelectorAll('input[name=sizef],input[name=sizeb]').forEach(r => r.addEventListener('change', renderHints));
 renderHints();
