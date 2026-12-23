@@ -142,7 +142,7 @@ section{padding:86px 0}
 .controls .choice input:checked+span{background:var(--check);color:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .estimate{border-radius:18px}
 .cname{margin:0 0 10px;font-weight:700}.cname span{font-weight:400;color:var(--muted)}
-.dots{display:flex;flex-wrap:wrap;gap:9px;position:relative}
+.dots{display:flex;flex-wrap:wrap;gap:9px;position:relative;padding:4px;margin:-4px}
 .dot{width:36px;height:36px;border-radius:50%;border:1px solid var(--dot-line);box-shadow:inset 0 0 0 2px var(--white);cursor:pointer;padding:0}
 .dot[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
 .dot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -350,6 +350,7 @@ function renderColors() {
   const box = $('dots'), keep = new Set(list.map(c => c[0]));
   const old = new Map([...box.children].filter(b => b.classList.contains('dot')).map(b => [b.dataset.c, b]));
   const first = new Map([...old].map(([k, b]) => [k, [b.offsetLeft, b.offsetTop]]));
+  const h0 = box.offsetHeight;
   const anim = !REDUCED.matches && old.size > 0;
   /* sortints: deixem un fantasma que es desfà mentre la resta es reordena */
   old.forEach((b, k) => {
@@ -358,8 +359,8 @@ function renderColors() {
       const ghost = b.cloneNode(); ghost.removeAttribute('id'); ghost.tabIndex = -1; ghost.setAttribute('aria-hidden', 'true');
       ghost.style.cssText += ';position:absolute;left:' + first.get(k)[0] + 'px;top:' + first.get(k)[1] + 'px;pointer-events:none';
       box.appendChild(ghost);
-      ghost.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.3)' }], { duration: 260, easing: 'ease-out' });
-      setTimeout(() => ghost.remove(), 300);
+      ghost.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.3)' }], { duration: 220, easing: 'ease-out' });
+      setTimeout(() => ghost.remove(), 240);
     }
     b.remove();
   });
@@ -378,6 +379,13 @@ function renderColors() {
     const dx = f[0] - b.offsetLeft, dy = f[1] - b.offsetTop;
     if (dx || dy) b.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.3,.7,.2,1)' });
   });
+  /* l'alçada de la caixa també s'anima, perquè el text de sota no salti; durant el moviment tot queda retallat dins la caixa */
+  const h1 = box.offsetHeight;
+  if (anim && h0 !== h1) {
+    box.style.overflow = 'hidden';
+    box.animate([{ height: h0 + 'px' }, { height: h1 + 'px' }], { duration: 480, easing: 'cubic-bezier(.3,.7,.2,1)' });
+    setTimeout(() => { box.style.overflow = ''; }, 500);
+  }
   $('cname').innerHTML = cur[1] + ' <span>· ' + L.length + ' colores disponibles</span>';
   $('gimg').src = 'img/prendas/' + REFIMG[g] + '_' + colorCode + '.jpg';
   $('gimg').alt = NAME[g] + ' ' + cur[1];
